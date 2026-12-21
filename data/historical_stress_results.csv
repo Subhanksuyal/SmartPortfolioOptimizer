@@ -1,0 +1,34 @@
+Scenario,Start Date,End Date,Strategy,Stress Return (%),Maximum Drawdown (%)
+Worst Benchmark 20 Observations,2026-02-26,2026-03-30,Equal Weight | Full,-6.677593890392009,10.003879797237847
+Worst Benchmark 20 Observations,2026-02-26,2026-03-30,Equal Weight | Cost-Aware,-6.665559520484409,10.144218674389037
+Worst Benchmark 20 Observations,2026-02-26,2026-03-30,Historical Volatility | Full,-5.056434752038619,6.4660945987427665
+Worst Benchmark 20 Observations,2026-02-26,2026-03-30,Historical Volatility | Cost-Aware,-5.110196501105879,6.653607119270011
+Worst Benchmark 20 Observations,2026-02-26,2026-03-30,ML Volatility | Full,-4.986380537913848,7.091739889372106
+Worst Benchmark 20 Observations,2026-02-26,2026-03-30,ML Volatility | Cost-Aware,-5.029140416768918,7.253762468099534
+Worst Benchmark 20 Observations,2026-02-26,2026-03-30,Regime + Historical | Full,-5.056434752038619,6.466094598742734
+Worst Benchmark 20 Observations,2026-02-26,2026-03-30,Regime + Historical | Cost-Aware,-5.129921818854777,6.641110759273216
+Worst Benchmark 20 Observations,2026-02-26,2026-03-30,Regime + ML | Full,-4.98638053791387,7.091739889372106
+Worst Benchmark 20 Observations,2026-02-26,2026-03-30,Regime + ML | Cost-Aware,-5.062833179171944,7.24341917957142
+Worst Benchmark 20 Observations,2026-02-26,2026-03-30,NIFTY 50 (Price Index),-12.414033638434862,12.414033638434862
+Worst Benchmark 60 Observations,2025-12-23,2026-03-23,Equal Weight | Full,-4.367268879010211,12.475293485404904
+Worst Benchmark 60 Observations,2025-12-23,2026-03-23,Equal Weight | Cost-Aware,-4.311302272771556,12.665730909655116
+Worst Benchmark 60 Observations,2025-12-23,2026-03-23,Historical Volatility | Full,-2.918879335022051,8.535086742413656
+Worst Benchmark 60 Observations,2025-12-23,2026-03-23,Historical Volatility | Cost-Aware,-2.944550915521593,8.580706208305989
+Worst Benchmark 60 Observations,2025-12-23,2026-03-23,ML Volatility | Full,-2.598276097383856,8.857213418345378
+Worst Benchmark 60 Observations,2025-12-23,2026-03-23,ML Volatility | Cost-Aware,-2.622674756366361,8.816971644043193
+Worst Benchmark 60 Observations,2025-12-23,2026-03-23,Regime + Historical | Full,-3.032274711342242,8.504076819676277
+Worst Benchmark 60 Observations,2025-12-23,2026-03-23,Regime + Historical | Cost-Aware,-3.092710259828235,8.553750275886173
+Worst Benchmark 60 Observations,2025-12-23,2026-03-23,Regime + ML | Full,-2.7042052646977677,8.810866517089554
+Worst Benchmark 60 Observations,2025-12-23,2026-03-23,Regime + ML | Cost-Aware,-2.775589756371055,8.851042017010247
+Worst Benchmark 60 Observations,2025-12-23,2026-03-23,NIFTY 50 (Price Index),-13.998849933308232,14.493393207735972
+Benchmark Maximum Drawdown,2024-09-26,2025-03-04,Equal Weight | Full,-0.04071804929454137,4.058095588384569
+Benchmark Maximum Drawdown,2024-09-26,2025-03-04,Equal Weight | Cost-Aware,0.014841146857325072,4.145647102039874
+Benchmark Maximum Drawdown,2024-09-26,2025-03-04,Historical Volatility | Full,0.8667527256151386,2.9945917470313943
+Benchmark Maximum Drawdown,2024-09-26,2025-03-04,Historical Volatility | Cost-Aware,0.775743021530495,3.060353800552107
+Benchmark Maximum Drawdown,2024-09-26,2025-03-04,ML Volatility | Full,0.8632708948208334,2.975517976836628
+Benchmark Maximum Drawdown,2024-09-26,2025-03-04,ML Volatility | Cost-Aware,0.8682351631342122,2.9676010135193054
+Benchmark Maximum Drawdown,2024-09-26,2025-03-04,Regime + Historical | Full,0.6754549714094615,3.1785663099389017
+Benchmark Maximum Drawdown,2024-09-26,2025-03-04,Regime + Historical | Cost-Aware,0.6018532218326156,3.226286089581254
+Benchmark Maximum Drawdown,2024-09-26,2025-03-04,Regime + ML | Full,0.724414790249428,3.10908931060635
+Benchmark Maximum Drawdown,2024-09-26,2025-03-04,Regime + ML | Cost-Aware,0.7286208449785558,3.105442879064091
+Benchmark Maximum Drawdown,2024-09-26,2025-03-04,NIFTY 50 (Price Index),-15.766678303740743,15.766678303740743
